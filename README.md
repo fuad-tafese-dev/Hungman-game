@@ -4,7 +4,7 @@ This is my Day 7 Python project — a Hangman game in the terminal. The computer
 
 Correct guesses fill in the blanks. Wrong guesses cost me a life, and the ASCII hangman drawing grows with each mistake. I have 6 lives. The game also warns me if I guess the same letter twice, which I added after making that mistake myself a few times.
 
-The code is split across files: `hangman_words.py` for the word list, `hangman_art.py` for the logo and stages, and the exercise files show how I built the game step by step.
+The code is split across files: `Hungman_word.py` for the word list, `Hungman_art.py` for the logo and stages, and the exercise files show how I built the game step by step.
 
 ## How to run it
 
